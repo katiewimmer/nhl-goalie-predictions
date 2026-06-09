@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+.ipynb_checkpoints/
+
+# Project data — raw pulls and large derived files are not committed.
+# See data/README.md for how to regenerate them.
+data/raw/*.csv
+data/combined_pbp.parquet
+data/training_vectors.csv
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
